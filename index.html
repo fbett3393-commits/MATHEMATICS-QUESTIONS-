@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+<title>Grade 8 Mathematics Master Quiz</title>
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family:Arial, sans-serif;
+    }
+
+    body{
+        background:#0f172a;
+        color:white;
+        padding:20px;
+    }
+
+    .container{
+        max-width:900px;
+        margin:auto;
+    }
+
+    .header{
+        text-align:center;
+        margin-bottom:30px;
+    }
+
+    .header h1{
+        font-size:40px;
+        color:#38bdf8;
+        margin-bottom:10px;
+    }
+
+    .header p{
+        color:#cbd5e1;
+    }
+
+    .card{
+        background:white;
+        color:black;
+        padding:20px;
+        border-radius:15px;
+        margin-bottom:20px;
+        box-shadow:0 5px 15px rgba(0,0,0,0.3);
+        transition:0.3s;
+    }
+
+    .card:hover{
+        transform:translateY(-5px);
+    }
+
+    .question{
+        font-size:20px;
+        font-weight:bold;
+    }
+
+    .answer{
+        margin-top:10px;
+        display:none;
+        color:green;
+        font-weight:bold;
+    }
+
+    .btn{
+        margin-top:15px;
+        padding:12px 20px;
+        border:none;
+        background:#facc15;
+        color:black;
+        font-size:16px;
+        font-weight:bold;
+        border-radius:10px;
+        cursor:pointer;
+        transition:0.3s;
+    }
+
+    .btn:hover{
+        background:#eab308;
+    }
+
+    .footer{
+        text-align:center;
+        margin-top:40px;
+        color:#cbd5e1;
+    }
+
+    .top-box{
+        background:#1e293b;
+        padding:20px;
+        border-radius:15px;
+        margin-bottom:30px;
+        text-align:center;
+    }
+
+    .top-box h2{
+        color:#facc15;
+        margin-bottom:10px;
+    }
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <h1>🌟 Grade 8 Mathematics Master Quiz 🌟</h1>
+        <p>Practice Mathematics in a Fun and Smart Way</p>
+    </div>
+
+    <div class="top-box">
+        <h2>📚 Topics Covered</h2>
+        <p>
+            Numbers • Algebra • Geometry • Fractions • Ratios • Statistics
+        </p>
+    </div>
+
+    <!-- QUESTIONS -->
+
+    <div class="card">
+        <div class="question">1. What is 48 × 5?</div>
+        <div class="answer">Answer: 240</div>
+    </div>
+
+    <div class="card">
+        <div class="question">2. Solve: x + 7 = 15</div>
+        <div class="answer">Answer: x = 8</div>
+    </div>
+
+    <div class="card">
+        <div class="question">3. Find the area of a rectangle with length 10 cm and width 4 cm.</div>
+        <div class="answer">Answer: 40 cm²</div>
+    </div>
+
+    <div class="card">
+        <div class="question">4. Convert 0.25 into a fraction.</div>
+        <div class="answer">Answer: 1/4</div>
+    </div>
+
+    <div class="card">
+        <div class="question">5. What is the sum of angles in a triangle?</div>
+        <div class="answer">Answer: 180°</div>
+    </div>
+
+    <div class="card">
+        <div class="question">6. Simplify: 144 ÷ 12</div>
+        <div class="answer">Answer: 12</div>
+    </div>
+
+    <div class="card">
+        <div class="question">7. What is the cube of 3?</div>
+        <div class="answer">Answer: 27</div>
+    </div>
+
+    <div class="card">
+        <div class="question">8. Add: 2/5 + 1/5</div>
+        <div class="answer">Answer: 3/5</div>
+    </div>
+
+    <div class="card">
+        <div class="question">9. Change 75% to a decimal.</div>
+        <div class="answer">Answer: 0.75</div>
+    </div>
+
+    <div class="card">
+        <div class="question">10. Simplify the ratio 12:18.</div>
+        <div class="answer">Answer: 2:3</div>
+    </div>
+
+    <div class="card">
+        <div class="question">11. Expand: 2(x + 3)</div>
+        <div class="answer">Answer: 2x + 6</div>
+    </div>
+
+    <div class="card">
+        <div class="question">12. Convert 5 metres to centimetres.</div>
+        <div class="answer">Answer: 500 cm</div>
+    </div>
+
+    <div class="card">
+        <div class="question">13. Find the average of 10, 20, and 30.</div>
+        <div class="answer">Answer: 20</div>
+    </div>
+
+    <div class="card">
+        <div class="question">14. Name a shape with 8 sides.</div>
+        <div class="answer">Answer: Octagon</div>
+    </div>
+
+    <div class="card">
+        <div class="question">15. What is the formula for the circumference of a circle?</div>
+        <div class="answer">Answer: C = 2πr</div>
+    </div>
+
+    <!-- BUTTON -->
+
+    <center>
+        <button class="btn" onclick="showAnswers()">
+            🔒 Unlock Answers
+        </button>
+    </center>
+
+    <div class="footer">
+        <p>Created by Festus Kipkorir Bett</p>
+        <p>RVIST Mechanical Production Student</p>
+    </div>
+
+</div>
+
+<script>
+
+function showAnswers(){
+
+    let password = prompt("Enter Password to View Answers");
+
+    if(password === "14342"){
+
+        let answers = document.querySelectorAll(".answer");
+
+        answers.forEach(answer => {
+            answer.style.display = "block";
+        });
+
+        alert("Answers Unlocked Successfully!");
+
+    } else {
+
+        alert("Wrong Password!");
+
+    }
+
+}
+
+</script>
+
+</body>
+  </html>
